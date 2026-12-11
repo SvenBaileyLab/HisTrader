@@ -1,5 +1,0 @@
-sample,fastq_1,fastq_2,replicate
-ATAC_DHT,fastq/ATAC_DHT_REP1_R1.fastq.gz,fastq/ATAC_DHT_REP1_R2.fastq.gz,1
-ATAC_DHT,fastq/ATAC_DHT_REP2_R1.fastq.gz,fastq/ATAC_DHT_REP2_R2.fastq.gz,2
-ATAC_veh,fastq/ATAC_veh_REP1_R1.fastq.gz,fastq/ATAC_veh_REP1_R2.fastq.gz,1
-ATAC_veh,fastq/ATAC_veh_REP2_R1.fastq.gz,fastq/ATAC_veh_REP2_R2.fastq.gz,2

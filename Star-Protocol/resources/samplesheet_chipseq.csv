@@ -1,5 +1,0 @@
-sample,fastq_1,fastq_2,replicate,antibody,control,control_replicate
-H3K27ac_DHT,fastq/H3K27ac_DHT_REP1_R1.fastq.gz,fastq/H3K27ac_DHT_REP1_R2.fastq.gz,1,H3K27ac,,
-H3K27ac_DHT,fastq/H3K27ac_DHT_REP2_R1.fastq.gz,fastq/H3K27ac_DHT_REP2_R2.fastq.gz,2,H3K27ac,,
-H3K27ac_veh,fastq/H3K27ac_veh_REP1_R1.fastq.gz,fastq/H3K27ac_veh_REP1_R2.fastq.gz,1,H3K27ac,,
-H3K27ac_veh,fastq/H3K27ac_veh_REP2_R1.fastq.gz,fastq/H3K27ac_veh_REP2_R2.fastq.gz,2,H3K27ac,,
