@@ -1,0 +1,46 @@
+name: Histrader
+
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+
+dependencies:
+  # Workflow engine
+  - python=3.11
+  - pip
+  - git
+  - openjdk=17
+  - nextflow=24.10.4
+  - mamba=1.5.12
+
+  # Genomic command-line programs
+  - macs2=2.2.9.1
+  - bedtools=2.31.1
+  - samtools
+  - deeptools=3.5.6          # 4.x rejects HisTrader BED files (column 6 is not a strand)
+  - meme=5.5.8
+  - ucsc-bedclip
+  - ucsc-bedgraphtobigwig
+
+  # Python analysis and plotting
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+  - pybigwig
+  - pyranges
+
+  # Motif-enrichment plotting
+  - r-base=4.4
+  - r-tidyverse
+  - r-ggrepel
+
+  # Optional differential peak analysis for experiments with >=3 replicates
+  - bioconductor-diffbind
+  - bioconductor-deseq2
+
+  # HisTrader 1.1.0 (latest release; GitHub tag v1.1.0) from PyPI
+  - pip:
+      - histrader==1.1.0

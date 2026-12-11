@@ -1,0 +1,9 @@
+sample	assay	condition	nfcore_sample	nfcore_replicate	gsm	geo_title	geo_replicate	srr	spots	layout	cell_line	genome	fastq_1	fastq_2
+H3K27ac_DHT_REP1	H3K27ac	DHT	H3K27ac_DHT	1	GSM6234909	H3K27ac ChIP-seq, 16hr, R2	2	SRR19625574	33512678	PAIRED	LNCaP	hg38	fastq/H3K27ac_DHT_REP1_R1.fastq.gz	fastq/H3K27ac_DHT_REP1_R2.fastq.gz
+H3K27ac_DHT_REP2	H3K27ac	DHT	H3K27ac_DHT	2	GSM6234910	H3K27ac ChIP-seq, 16hr, R3	3	SRR19625573	36937960	PAIRED	LNCaP	hg38	fastq/H3K27ac_DHT_REP2_R1.fastq.gz	fastq/H3K27ac_DHT_REP2_R2.fastq.gz
+H3K27ac_veh_REP1	H3K27ac	veh	H3K27ac_veh	1	GSM6234907	H3K27ac ChIP-seq, veh, R2	2	SRR19625576	34298480	PAIRED	LNCaP	hg38	fastq/H3K27ac_veh_REP1_R1.fastq.gz	fastq/H3K27ac_veh_REP1_R2.fastq.gz
+H3K27ac_veh_REP2	H3K27ac	veh	H3K27ac_veh	2	GSM6234908	H3K27ac ChIP-seq, veh, R3	3	SRR19625575	27870357	PAIRED	LNCaP	hg38	fastq/H3K27ac_veh_REP2_R1.fastq.gz	fastq/H3K27ac_veh_REP2_R2.fastq.gz
+ATAC_DHT_REP1	ATAC	DHT	ATAC_DHT	1	GSM6234913	ATAC-seq, 16hr, R1	1	SRR19625570	32410458	PAIRED	LNCaP	hg38	fastq/ATAC_DHT_REP1_R1.fastq.gz	fastq/ATAC_DHT_REP1_R2.fastq.gz
+ATAC_DHT_REP2	ATAC	DHT	ATAC_DHT	2	GSM6234914	ATAC-seq, 16hr, R2	2	SRR19625569	47070890	PAIRED	LNCaP	hg38	fastq/ATAC_DHT_REP2_R1.fastq.gz	fastq/ATAC_DHT_REP2_R2.fastq.gz
+ATAC_veh_REP1	ATAC	veh	ATAC_veh	1	GSM6234911	ATAC-seq, veh, R1	1	SRR19625572	41907922	PAIRED	LNCaP	hg38	fastq/ATAC_veh_REP1_R1.fastq.gz	fastq/ATAC_veh_REP1_R2.fastq.gz
+ATAC_veh_REP2	ATAC	veh	ATAC_veh	2	GSM6234912	ATAC-seq, veh, R2	2	SRR19625571	51046315	PAIRED	LNCaP	hg38	fastq/ATAC_veh_REP2_R1.fastq.gz	fastq/ATAC_veh_REP2_R2.fastq.gz
